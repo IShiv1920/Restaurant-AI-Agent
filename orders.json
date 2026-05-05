@@ -1,0 +1,58 @@
+[
+  {
+    "order_id": "ORD1001",
+    "platform": "Swiggy",
+    "customer_name": "Rahul",
+    "phone": "9876543210",
+    "items": ["Paneer Pizza", "Cold Coffee"],
+    "status": "out_for_delivery",
+    "eta_minutes": 5,
+    "delivery_partner": "Amit",
+    "payment_status": "paid",
+    "refund_status": "not_requested",
+    "refund_eligible": false,
+    "last_updated": "2026-05-05 12:05:00"
+  },
+  {
+    "order_id": "ORD1002",
+    "platform": "Zomato",
+    "customer_name": "Priya",
+    "phone": "9876500001",
+    "items": ["Veg Burger", "French Fries"],
+    "status": "preparing",
+    "eta_minutes": 20,
+    "delivery_partner": "",
+    "payment_status": "paid",
+    "refund_status": "not_requested",
+    "refund_eligible": true,
+    "last_updated": "2026-05-05 12:08:00"
+  },
+  {
+    "order_id": "ORD1003",
+    "platform": "Direct",
+    "customer_name": "Arjun",
+    "phone": "9876500002",
+    "items": ["Masala Dosa", "Filter Coffee"],
+    "status": "delivered",
+    "eta_minutes": 0,
+    "delivery_partner": "Suresh",
+    "payment_status": "paid",
+    "refund_status": "not_requested",
+    "refund_eligible": true,
+    "last_updated": "2026-05-05 11:40:00"
+  },
+  {
+    "order_id": "ORD1004",
+    "platform": "Zomato",
+    "customer_name": "Neha",
+    "phone": "9876500003",
+    "items": ["Chicken Biryani", "Raita"],
+    "status": "delayed",
+    "eta_minutes": 18,
+    "delivery_partner": "Imran",
+    "payment_status": "paid",
+    "refund_status": "not_requested",
+    "refund_eligible": true,
+    "last_updated": "2026-05-05 12:12:00"
+  }
+]

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tasty Bites Order Assistant</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="map-stage">
+        <header class="topbar">
+          <div class="brand">
+            <div class="brand-mark">TB</div>
+            <div>
+              <h1>Tasty Bites</h1>
+              <p>Jaipur order concierge</p>
+            </div>
+          </div>
+          <div class="live-badge">
+            <span></span>
+            Assistant online
+          </div>
+        </header>
+
+        <div class="map-board">
+          <div class="grid-layer"></div>
+          <div class="road road-a"></div>
+          <div class="road road-b"></div>
+          <div class="road road-c"></div>
+
+          <div class="place restaurant-place">
+            <span>TB</span>
+            <strong>Kitchen</strong>
+          </div>
+          <div class="place customer-place">
+            <span>You</span>
+            <strong>Delivery</strong>
+          </div>
+          <div class="driver-marker">GO</div>
+
+          <div class="status-orbit">
+            <small>Live ETA</small>
+            <strong id="heroEta">--</strong>
+            <em id="heroStatus">Ready</em>
+          </div>
+
+          <div class="bot-3d">
+            <div class="bot-head">
+              <span></span>
+              <span></span>
+            </div>
+            <div class="bot-body"></div>
+            <div class="bot-shadow"></div>
+          </div>
+
+          <div class="food-stack">
+            <div class="food-card card-one">Pizza</div>
+            <div class="food-card card-two">Fries</div>
+            <div class="food-card card-three">Cola</div>
+          </div>
+        </div>
+
+        <div class="feature-strip">
+          <button data-message="Where is my order?">
+            <span>Track</span>
+            Find live order status
+          </button>
+          <button data-message="Why is it late?">
+            <span>Delay</span>
+            Get a clear ETA
+          </button>
+          <button data-message="Who is the delivery partner?">
+            <span>Partner</span>
+            Check rider details
+          </button>
+          <button data-message="I need help with my order">
+            <span>Issues</span>
+            Show support options
+          </button>
+        </div>
+      </section>
+
+      <section class="assistant-panel">
+        <div class="lookup-card" id="lookupPanel">
+          <span class="eyebrow">Start here</span>
+          <h2>Ask about your food order</h2>
+          <p>Use an order ID, phone number, or a normal question like "where is my order?".</p>
+          <form id="lookupForm" class="lookup-form">
+            <input id="lookupInput" autocomplete="off" placeholder="ORD1001 or 9876543210">
+            <button type="submit">Track</button>
+          </form>
+          <div class="demo-orders">
+            <button data-example="ORD1001">ORD1001</button>
+            <button data-example="ORD1002">ORD1002</button>
+            <button data-example="ORD1004">ORD1004</button>
+          </div>
+        </div>
+
+        <section class="order-dock hidden" id="orderCard">
+          <div class="dock-head">
+            <div>
+              <span class="eyebrow">Current order</span>
+              <h2 id="orderTitle">Order</h2>
+            </div>
+            <span id="platformChip" class="platform-chip">Platform</span>
+          </div>
+
+          <div class="dock-metrics">
+            <div>
+              <strong id="etaText">--</strong>
+              <span>ETA</span>
+            </div>
+            <div>
+              <strong id="statusText">Ready</strong>
+              <span>Status</span>
+            </div>
+          </div>
+
+          <ol class="timeline" id="timeline"></ol>
+
+          <div class="order-meta">
+            <span id="itemsText">Items will appear here</span>
+            <span id="partnerText">Partner details pending</span>
+          </div>
+        </section>
+
+        <section class="chat-card">
+          <div class="chat-head">
+            <div>
+              <span class="eyebrow">AI chat</span>
+              <h2>Customer support</h2>
+            </div>
+            <span class="mood-chip">Friendly mode</span>
+          </div>
+
+          <div id="chatLog" class="chat-log"></div>
+
+          <div id="issueOptions" class="issue-options hidden"></div>
+
+          <div class="suggestions">
+            <button data-message="Hey chat">Hey chat</button>
+            <button data-message="Where is my order?">Where is my order?</button>
+            <button data-message="Why is it late?">Why late?</button>
+            <button data-message="I need help with my order">Order issues</button>
+            <button data-message="I want refund">Refund</button>
+          </div>
+
+          <form id="chatForm" class="composer">
+            <input id="messageInput" autocomplete="off" placeholder="Message the assistant">
+            <button type="submit">Send</button>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
